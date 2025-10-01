@@ -34,7 +34,7 @@ Proyek ini adalah implementasi sederhana dari sistem **Login** dan **Registrasi*
    ```
 2. Masuk ke folder project:
    ```bash
-   cd Login-modern-geser
+   cd Login-Regis-modern-geser
    ```
 3. Buka **index.html** di browser.
 
